@@ -1,6 +1,7 @@
 """
 OFFICE MONITOR + REMOTE CONTROL
 pip install flask pyautogui Pillow
+pip install flask flask-socketio eventlet
 python main.py
 ngrok http 5000
 """
